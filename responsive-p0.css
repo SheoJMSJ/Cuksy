@@ -1,17 +1,4 @@
 @media screen and (max-width: 800px) {
-  .switcheroo[direction="vertical"] .switcheroo__squircles {
-  flex-direction: row;
-  flex-wrap: wrap;
-  }
-  .switcheroo__squircle {
-  width: 100px;
-  height: 100px;
-  }
-  .switcheroo[direction="vertical"] {
-  height: auto;
-  width: 100%;
-}
-
 
 
   
