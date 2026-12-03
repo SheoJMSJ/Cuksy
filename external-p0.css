@@ -1,1 +1,71 @@
-
+/* akcept */
+.akceptHEAD {
+ background: #1a1a1a;
+ color: #c4c4c4;
+ width: 300px;
+ height: 30px;
+ letter-spacing: 1px;
+ padding-top: 16px; 
+ text-transform: uppercase;
+ text-align:center !important;
+ border-top: 1px solid #222222;
+ border-left: 1px solid #222222;
+ margin: 10px auto;
+ font: 11px 'Montserrat', sans-serif;
+ border-bottom: 4px solid #B2843E;
+ border-right: 1px solid #222222;
+}
+.akceptPOST {
+ background-image: url('https://2img.net/i.imgur.com/XcbjUkc.png');
+ padding: 0px 12px; 12px;
+ width: 300px;
+ background: #1a1a1a;
+ margin: 10px auto;
+ text-align: justify;
+ font-family: 'Montserrat', sans-serif; 
+ color: #b9b9b9;
+ background: #1C1C1C;
+ border: 1px solid #222222;
+}
+.akceptPOST b {color: #B2843E; text-transform: uppercase; font: 11px; font-weight:bold;}
+.akceptPOST h1 {
+ color: #B2843E;
+ text-transform: uppercase;
+ font: 10px;
+ font-weight: lighter; 
+ font-family: 'Montserrat', sans-serif;
+}
+.akceptTEKST {
+ padding: 0px 12px; 12px;
+ width: 275px;
+ background: #1F1F1F;
+ margin: -7px 0 0 auto;
+ padding-bottom:12px;
+ text-align: justify;
+ font-family: 'Montserrat', sans-serif; 
+ color: #b9b9b9;
+ background: #1C1C1C;
+ border-bottom: 1px solid #222222;
+ border-left: 1px solid #222222;
+ border-right: 1px solid #222222;
+}
+.naglowek {
+ border-top: 1px solid #111111; 
+ border-left: 1px solid #111111; 
+ border-right: 1px solid #111111; 
+ opacity: 0.6;
+ transition: all .4s linear; 
+ -o-transition: all .4s linear; 
+ -moz-transition: all .4s linear; 
+ -webkit-transition: all .4s linear;
+ margin-bottom: -40px;
+}
+.naglowek:hover {
+ margin-bottom: 0x;
+ opacity: 0.8;
+ transition: all .4s linear; 
+ -o-transition: all .4s linear; 
+ -moz-transition: all .4s linear; 
+ -webkit-transition: all .4s linear;
+}
+a span[style="color:#929294"] strong {text-decoration: line-through;}
